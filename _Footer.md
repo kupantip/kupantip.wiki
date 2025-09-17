@@ -6,7 +6,8 @@ Follow these rules and use the provided scripts before committing.
 ---
 
 ## 📁 File & Folder Naming
-- ✅ **Use kebab-case** for files & folders: `user-card.tsx`, `use-user.ts`.
+- ✅ **Use PascalCase** for components files: `UserCard.tsx`, `use-user.ts`.
+- ✅ **Use camelCase** for function files: `useUser.ts`.
 - ✅ Co-locate component files in their own folder:
 
 - ✅ Use `@/` absolute imports instead of deep relative paths.
