@@ -1,5 +1,3 @@
-# 📦 Pull Request (PR) Template
-
 Every PR should explain what changed and why in a clear, structured way.
 ```md
 ## 📝 Summary
