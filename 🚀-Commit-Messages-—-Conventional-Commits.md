@@ -1,4 +1,4 @@
-# 📌 Commit Format
+## 📌 Commit Format
 ```bash
 <type>(<scope>): <short summary>
 
